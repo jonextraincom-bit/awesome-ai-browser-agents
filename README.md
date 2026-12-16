@@ -23,6 +23,7 @@ Contributions welcome — see [Contributing](#contributing).
 
 - [Perplexity Comet](https://www.perplexity.ai/comet) - Browser with a built-in AI assistant that can browse and complete tasks.
 - [Opera Neon](https://www.opera.com/neon) - Agentic browser from Opera.
+- [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) - Chromium browser with an optional AI assistant and separate profiles for testing a site as different users.
 - [Dia](https://www.diabrowser.com) - AI-first browser from The Browser Company.
 
 ## Developer frameworks
